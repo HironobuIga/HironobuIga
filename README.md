@@ -2,6 +2,11 @@
 
 **Software Engineer — AI Agents, Cloud & Mobile**
 
+[![X](https://img.shields.io/badge/X-@iganin__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/iganin_dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hironobu_Iga-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hironobu-iga-79994010a/)
+[![Speaker Deck](https://img.shields.io/badge/Speaker_Deck-hironobuiga-009287?style=flat-square&logo=speakerdeck&logoColor=white)](https://speakerdeck.com/hironobuiga)
+[![Qiita](https://img.shields.io/badge/Qiita-iganin-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/iganin)
+
 I'm a Tokyo-based software engineer with more than a decade of experience across
 mobile applications, backend systems, cloud architecture, technical leadership,
 and engineering management.
@@ -30,11 +35,17 @@ new technologies into reliable systems and helping teams deliver them.
 
 ## Recognition
 
+[![2026 Japan AWS Top Engineers](https://img.shields.io/badge/Japan_AWS_Top_Engineers-2026-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/jp/blogs/psa/2026-japan-aws-top-engineers/)
+[![All AWS Certifications](https://img.shields.io/badge/All_AWS_Certifications-2025_%26_2026-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/jp/blogs/psa/2026-japan-all-aws-certifications-engineers/)
+
 - [**2026 Japan AWS Top Engineers (AI/ML Data Engineer)**](https://aws.amazon.com/jp/blogs/psa/2026-japan-aws-top-engineers/)
 - [**2026 Japan All AWS Certifications Engineers**](https://aws.amazon.com/jp/blogs/psa/2026-japan-all-aws-certifications-engineers/)
 - [**2025 Japan All AWS Certifications Engineers**](https://aws.amazon.com/jp/blogs/psa/2025-japan-all-aws-certifications-engineers/)
 
 ## Certifications
+
+[![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-9_credentials-5E5E5E?style=flat-square&logo=microsoft&logoColor=white)](https://www.linkedin.com/in/hironobu-iga-79994010a/)
+[![Cloud Native](https://img.shields.io/badge/Cloud_Native-CKA_%7C_KCNA_%7C_KCSA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://www.linkedin.com/in/hironobu-iga-79994010a/)
 
 ### Microsoft — 9 certifications
 
