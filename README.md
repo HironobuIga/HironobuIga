@@ -51,7 +51,7 @@ new technologies into reliable systems and helping teams deliver them.
 
 - [Technical articles on Qiita](https://qiita.com/iganin)
 - [Development notes on Iganin's blog](https://iganin.hatenablog.com/)
-- [Presentation archive on SlideShare](https://www.slideshare.net/IgaHironobu)
+- [Presentation archive on Speaker Deck](https://speakerdeck.com/hironobuiga)
 
 ## Connect
 
